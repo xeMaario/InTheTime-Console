@@ -73,34 +73,56 @@ Cada integrante debe realizar realmente su parte y subir sus propios commits des
 
 ## 8. Flujo de trabajo con Git y GitHub
 
-La rama principal será `main`. Cada integrante debe trabajar en su rama:
+El proyecto utiliza Git y GitHub para organizar el desarrollo mediante ramas independientes y Pull Requests.
 
-- Hernán: `feature/hernan-inventario`
-- Victoria: `feature/victoria-historial-eventos`
-- Diego: `feature/diego-puntuaciones-integracion`
+La rama principal es `main`. Cada integrante cuenta con una rama de trabajo:
 
-Ejemplo de comandos para cada integrante (cambiar el nombre de la rama según corresponda):
+- **Hernán:** `feature/inventario-hernan`
+- **Victoria:** `feature/historial-eventos-victoria`
+- **Diego:** `feature/puntuaciones-diego`
+
+### Proceso de trabajo
+
+Cada integrante debe realizar sus cambios en su propia rama y registrarlos mediante commits.
+
+Ejemplo para actualizar la rama de Hernán:
 
 ```bash
 git switch main
 git pull origin main
-git switch -c feature/hernan-inventario
-# realizar los cambios asignados
-git add .
-git commit -m "Agrega inventario con List"
-git push -u origin feature/hernan-inventario
+git switch feature/inventario-hernan
+git pull origin feature/inventario-hernan
 ```
 
-Después, en GitHub:
+Después de realizar los cambios correspondientes:
 
-1. Abrir **Pull requests** y seleccionar **New pull request**.
-2. Elegir como destino `main` y como origen la rama propia.
-3. Explicar qué se modificó y cómo se probó.
-4. Solicitar a otro integrante que revise el código.
-5. El revisor deja comentarios y aprueba cuando los cambios estén correctos.
-6. Integrar el Pull Request a `main`.
+```bash
+git add .
+git commit -m "Mejora el inventario con List"
+git push
+```
 
-El revisor debe ser una persona distinta del autor del Pull Request. Si los tres integrantes participan, pueden revisar por turnos: Hernán revisa a Victoria, Victoria revisa a Diego y Diego revisa a Hernán.
+Los demás integrantes siguen el mismo procedimiento utilizando sus respectivas ramas.
+
+### Pull Requests y revisión
+
+1. Entrar al repositorio en GitHub.
+2. Abrir la sección **Pull requests**.
+3. Seleccionar **New pull request**.
+4. Elegir `main` como rama de destino y la rama del integrante como origen.
+5. Describir los cambios realizados y las pruebas efectuadas.
+6. Solicitar la revisión de otro integrante.
+7. Después de la aprobación, integrar los cambios a `main`.
+
+### Organización de las revisiones
+
+Los integrantes pueden revisar el trabajo de sus compañeros por turnos:
+
+- Hernán revisa el Pull Request de Victoria.
+- Victoria revisa el Pull Request de Diego.
+- Diego revisa el Pull Request de Hernán.
+
+El autor del Pull Request no debe aprobar su propio trabajo.
 
 ## 9. Evidencias recomendadas para la entrega
 
